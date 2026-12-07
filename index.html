@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusConnect | Student Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input class="menu-check" type="checkbox" id="menu-check" aria-label="Toggle navigation">
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="#overview"><span class="brand-mark">c<span>.</span></span><span><b>campusconnect</b><small>STUDENT PORTAL</small></span></a>
+    <p class="nav-label">WORKSPACE</p>
+    <nav>
+      <a class="active" href="#overview"><i>▦</i> Overview</a>
+      <a href="#profile"><i>♙</i> My profile</a>
+      <a href="#attendance"><i>◷</i> Attendance</a>
+      <a href="#academics"><i>▤</i> Academics</a>
+      <a href="#timetable"><i>▦</i> Timetable</a>
+      <a href="#announcements"><i>♧</i> Announcements <em>3</em></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="help"><span>?</span><b>Need a little help?</b><p>For student record updates, contact the college office.</p><a href="mailto:studenthelp@example.edu">Contact support ↗</a></div>
+      <div class="user"><div class="avatar">AR</div><div><b>Arjun Reddy</b><small>Student · 23CS001</small></div></div>
+    </div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <label class="menu-button" for="menu-check">☰</label>
+      <div class="crumb">Student workspace <span>/</span> <b>Overview</b></div>
+      <div class="top-right"><span>Academic year <b>2024–25</b></span><a class="bell" href="#announcements">♧<i></i></a><div class="avatar">AR</div><div class="user-name"><b>Arjun Reddy</b><small>Computer Science</small></div></div>
+    </header>
+
+    <div class="content">
+      <section class="welcome" id="overview">
+        <div><div class="eyebrow">— &nbsp; MONDAY, 12 MAY 2025</div><h1>Your campus, <i>at a glance.</i></h1><p>Welcome back, Arjun. Here's your academic snapshot for this semester.</p></div>
+        <span class="semester">● &nbsp; Semester IV &nbsp;⌄</span>
+      </section>
+
+      <section class="metrics">
+        <article class="metric"><div class="metric-head">ATTENDANCE RATE <span class="icon blue">◷</span></div><strong>86.4<small>%</small></strong><p><b class="positive">↗ 2.4%</b> from last month</p><div class="track"><i style="width:86.4%"></i></div></article>
+        <article class="metric"><div class="metric-head">CURRENT CGPA <span class="icon purple">✳</span></div><strong>8.2<small class="sub">/10</small></strong><p><b class="positive">Very good</b> overall performance</p><div class="track purple-track"><i style="width:82%"></i></div></article>
+        <article class="metric"><div class="metric-head">CLASSES ATTENDED <span class="icon amber">▤</span></div><strong>190<small class="sub">/220</small></strong><p><b class="neutral">30 classes</b> missed this semester</p><div class="track amber-track"><i style="width:86.4%"></i></div></article>
+        <article class="metric"><div class="metric-head">REGISTERED SUBJECTS <span class="icon green">▦</span></div><strong>06</strong><p><b class="positive">Semester IV</b> active subjects</p><div class="footnote">B.Tech · CSE · Year 2</div></article>
+      </section>
+
+      <section class="two-col">
+        <article class="panel" id="profile">
+          <div class="panel-title"><div><small>STUDENT DETAILS</small><h2>Your profile</h2></div><a href="#profile-details">Full details ↗</a></div>
+          <div class="profile-head"><div class="avatar big">AR</div><div><h3>Arjun Reddy</h3><p>STU2024001 <span>·</span> 23CS001</p><label>● Active student</label></div></div>
+          <div class="profile-grid"><div><small>DEPARTMENT</small><b>Computer Science & Engineering</b></div><div><small>YEAR / SEMESTER</small><b>2nd Year · Semester IV</b></div><div><small>EMAIL ADDRESS</small><b>arjun.reddy@example.com</b></div><div><small>PHONE NUMBER</small><b>+91 98765 43210</b></div></div>
+        </article>
+        <article class="panel" id="attendance">
+          <div class="panel-title"><div><small>THIS SEMESTER</small><h2>Attendance overview</h2></div><a href="#attendance-details">View report ↗</a></div>
+          <div class="attendance-wrap"><div class="donut"><div><b>86.4<small>%</small></b><span>Overall</span></div></div><div class="attendance-copy"><b>Looking good, Arjun!</b><p>Your attendance is above the college's minimum requirement of 75%.</p><label>● &nbsp;Attended <b>190</b></label><label class="absent">● &nbsp;Absent <b>30</b></label></div></div>
+          <div class="hint">✦ &nbsp; Keep your attendance above 75% to stay eligible for examinations.</div>
+        </article>
+      </section>
+
+      <section class="panel subjects" id="academics">
+        <div class="panel-title"><div><small>ACADEMIC PERFORMANCE</small><h2>Subject progress</h2><p>A quick look at your attendance across registered subjects.</p></div><a href="#academic-details">Academic details ↗</a></div>
+        <div class="subject-row"><div><b>Data Structures</b><small>CS401</small></div><div class="bar"><i style="width:90.5%"></i></div><strong>90.5%</strong><label>On track</label></div>
+        <div class="subject-row"><div><b>Database Management Systems</b><small>CS402</small></div><div class="bar"><i style="width:85%"></i></div><strong>85.0%</strong><label>On track</label></div>
+        <div class="subject-row"><div><b>Computer Networks</b><small>CS403</small></div><div class="bar"><i style="width:81.6%"></i></div><strong>81.6%</strong><label>On track</label></div>
+        <div class="subject-row"><div><b>Operating Systems</b><small>CS404</small></div><div class="bar"><i style="width:87.5%"></i></div><strong>87.5%</strong><label>On track</label></div>
+        <div class="subject-row"><div><b>Discrete Mathematics</b><small>MA401</small></div><div class="bar warn"><i style="width:77.8%"></i></div><strong>77.8%</strong><label class="watch">Needs attention</label></div>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="panel" id="timetable">
+          <div class="panel-title"><div><small>YOUR WEEK</small><h2>Today's timetable</h2></div><a href="#weekly-timetable">Full week ↗</a></div>
+          <div class="day"><b>MONDAY</b><span>12 MAY</span></div>
+          <div class="class-row"><time>09:00<small>10:00 AM</small></time><i class="blue-line"></i><div><b>Data Structures</b><small>Room 204 · Prof. Kumar</small></div><em>CS401</em></div>
+          <div class="class-row"><time>10:00<small>11:00 AM</small></time><i class="purple-line"></i><div><b>Database Management</b><small>Room 205 · Dr. Meena</small></div><em>CS402</em></div>
+          <div class="class-row"><time>11:00<small>12:00 PM</small></time><i class="green-line"></i><div><b>Computer Networks</b><small>Room 203 · Prof. Rao</small></div><em>CS403</em></div>
+          <div class="class-row"><time>01:00<small>02:00 PM</small></time><i class="amber-line"></i><div><b>Operating Systems</b><small>Room 204 · Prof. Kumar</small></div><em>CS404</em></div>
+        </article>
+        <article class="panel" id="announcements">
+          <div class="panel-title"><div><small>CAMPUS BULLETIN</small><h2>Latest announcements</h2></div><span class="count">03 UPDATES</span></div>
+          <a class="notice" href="#notice-exam"><span class="tag exam">EXAM</span><div><b>Mid-semester examination schedule</b><small>Timetable published for Semester IV.</small><time>12 May 2025</time></div><em>↗</em></a>
+          <a class="notice" href="#notice-assignment"><span class="tag task">TASK</span><div><b>DBMS assignment submission</b><small>Submit your assignment by Friday.</small><time>10 May 2025</time></div><em>↗</em></a>
+          <a class="notice" href="#notice-event"><span class="tag event">EVENT</span><div><b>Annual day celebration</b><small>Registrations are open for students.</small><time>08 May 2025</time></div><em>↗</em></a>
+          <a class="all-link" href="#announcement-list">View all announcements <b>→</b></a>
+        </article>
+      </section>
+
+      <section class="panel detail" id="attendance-details"><div class="panel-title"><div><small>CLASS RECORD</small><h2>Attendance details</h2></div></div>
+        <div class="table-scroll"><table><thead><tr><th>Subject</th><th>Classes held</th><th>Attended</th><th>Attendance</th><th>Status</th></tr></thead><tbody>
+          <tr><td>Data Structures <small>CS401</small></td><td>42</td><td>38</td><td>90.5%</td><td>Good</td></tr><tr><td>Database Management Systems <small>CS402</small></td><td>40</td><td>34</td><td>85.0%</td><td>Good</td></tr><tr><td>Computer Networks <small>CS403</small></td><td>38</td><td>31</td><td>81.6%</td><td>Good</td></tr><tr><td>Operating Systems <small>CS404</small></td><td>40</td><td>35</td><td>87.5%</td><td>Good</td></tr><tr><td>Discrete Mathematics <small>MA401</small></td><td>36</td><td>28</td><td>77.8%</td><td>Near limit</td></tr><tr><td>Professional Communication <small>HS401</small></td><td>24</td><td>24</td><td>100%</td><td>Good</td></tr>
+        </tbody></table></div>
+      </section>
+
+      <section class="panel detail" id="academic-details"><div class="panel-title"><div><small>RESULTS & GRADES</small><h2>Academic details</h2><p>Sample internal and semester examination marks.</p></div></div>
+        <div class="table-scroll"><table><thead><tr><th>Subject</th><th>Code</th><th>Internal / 30</th><th>Exam / 70</th><th>Total / 100</th><th>Grade</th></tr></thead><tbody>
+          <tr><td>Data Structures</td><td>CS401</td><td>26</td><td>59</td><td>85</td><td>A</td></tr><tr><td>Database Management Systems</td><td>CS402</td><td>25</td><td>57</td><td>82</td><td>A</td></tr><tr><td>Computer Networks</td><td>CS403</td><td>24</td><td>54</td><td>78</td><td>B+</td></tr><tr><td>Operating Systems</td><td>CS404</td><td>27</td><td>60</td><td>87</td><td>A</td></tr><tr><td>Discrete Mathematics</td><td>MA401</td><td>23</td><td>52</td><td>75</td><td>B+</td></tr><tr><td>Professional Communication</td><td>HS401</td><td>28</td><td>61</td><td>89</td><td>A+</td></tr>
+        </tbody></table></div>
+      </section>
+
+      <section class="panel detail" id="weekly-timetable"><div class="panel-title"><div><small>WEEKLY SCHEDULE</small><h2>Class timetable</h2></div></div>
+        <div class="table-scroll"><table><thead><tr><th>Time</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>Saturday</th></tr></thead><tbody>
+          <tr><td>9–10 AM</td><td>Data Structures</td><td>DBMS</td><td>Networks</td><td>Data Structures</td><td>Mathematics</td><td>DBMS Lab</td></tr><tr><td>10–11 AM</td><td>DBMS</td><td>Networks</td><td>Operating Systems</td><td>Mathematics</td><td>Networks</td><td>DBMS Lab</td></tr><tr><td>11–12 PM</td><td>Networks</td><td>Data Structures</td><td>Mathematics</td><td>DBMS</td><td>Operating Systems</td><td>Library</td></tr><tr><td>12–1 PM</td><td colspan="6">Lunch break</td></tr><tr><td>1–2 PM</td><td>Operating Systems</td><td>Mathematics</td><td>DBMS</td><td>Networks</td><td>Communication</td><td>Sports</td></tr><tr><td>2–3 PM</td><td>Mathematics</td><td>Operating Systems</td><td>Communication</td><td>DS Lab</td><td>DBMS</td><td>Sports</td></tr>
+        </tbody></table></div>
+      </section>
+
+      <section class="panel detail" id="announcement-list"><div class="panel-title"><div><small>COLLEGE NOTICES</small><h2>Announcements</h2></div></div>
+        <div class="full-notice" id="notice-exam"><span class="tag exam">EXAM</span><div><b>Mid-semester examination schedule</b><p>The mid-semester examination timetable for Semester IV has been published. Please check subject-wise dates and report to the examination hall 15 minutes before the scheduled time.</p><small>12 May 2025 · Examination Cell</small></div></div>
+        <div class="full-notice" id="notice-assignment"><span class="tag task">TASK</span><div><b>Assignment submission reminder</b><p>Submit the Database Management Systems assignment to the respective faculty member by Friday, 16 May 2025.</p><small>10 May 2025 · CSE Department</small></div></div>
+        <div class="full-notice" id="notice-event"><span class="tag event">EVENT</span><div><b>College annual day celebration</b><p>The annual day celebration will be held on Saturday, 24 May 2025, in the college auditorium.</p><small>08 May 2025 · Student Affairs Office</small></div></div>
+        <div class="full-notice"><span class="tag task">INFO</span><div><b>Public holiday notice</b><p>The college will remain closed on Thursday, 15 May 2025, on account of a public holiday.</p><small>05 May 2025 · College Administration</small></div></div>
+      </section>
+
+      <section class="panel detail" id="profile-details"><div class="panel-title"><div><small>STUDENT RECORD</small><h2>Personal information</h2></div></div><div class="profile-grid detail-profile">
+        <div><small>FULL NAME</small><b>Arjun Reddy</b></div><div><small>STUDENT ID / ROLL NUMBER</small><b>STU2024001 / 23CS001</b></div><div><small>DEPARTMENT</small><b>Computer Science & Engineering</b></div><div><small>YEAR & SEMESTER</small><b>2nd Year · Semester IV</b></div><div><small>EMAIL ADDRESS</small><b>arjun.reddy@example.com</b></div><div><small>PHONE NUMBER</small><b>+91 98765 43210</b></div><div><small>DATE OF BIRTH</small><b>14 August 2005</b></div><div><small>PROGRAMME</small><b>Bachelor of Technology</b></div>
+      </div><p class="hint">To update registered information, please contact the college administration office.</p></section>
+
+      <footer><span>© 2025 CampusConnect · Student Information Portal</span><span>Academic demo project · HTML & CSS only</span></footer>
+    </div>
+  </main>
+</div>
+</body>
+</html>
